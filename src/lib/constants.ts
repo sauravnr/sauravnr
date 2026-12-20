@@ -28,7 +28,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 7,
-    title: "Sajilo Patro",
+    title: "Sahaj Patro",
     description:
       "A Nepali calendar app with offline BS dates, festivals, holidays, panchang, and BS/AD date conversion. Brings weather, reminders, news, and Nepali radio together in one mobile app.",
     technologies: ["React Native", "Expo", "JavaScript", "AsyncStorage"],
