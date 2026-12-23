@@ -66,6 +66,19 @@ export const PROJECTS: Project[] = [
     status: "live",
   },
   {
+    id: 11,
+    title: "Boardora",
+    description:
+      "A collection of 16 offline board, card, and puzzle games in one Android app, including Ludo, Chess, Carrom, Solitaire, Sudoku, and 8-Ball Pool. Features 3D tables, three computer difficulty levels, pass-and-play with friends, and automatic saves.",
+    technologies: ["TypeScript", "Three.js", "WebGL 2", "Capacitor", "Vite"],
+    images: [],
+    github: "",
+    demo: "",
+    playStore: "https://play.google.com/store/apps/details?id=com.boardora.games",
+    platform: "mobile app",
+    status: "live",
+  },
+  {
     id: 10,
     title: "Abhigat Staff",
     description:
